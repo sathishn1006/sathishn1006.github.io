@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Sathish Nagarajan, Mechanical Engineer, MBA and Computer Systems Master's Student.">
+<title>Sathish Nagarajan | Professional Portfolio</title>
+<style>
+:root {
+  --navy: #10243a;
+  --blue: #087eaf;
+  --cyan: #20b8c9;
+  --light: #f3f7fb;
+  --text: #263445;
+  --muted: #64748b;
+}
+* { box-sizing: border-box; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--light);
+  line-height: 1.7;
+}
+header {
+  background: var(--navy);
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.logo { font-size: 21px; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+nav a:hover { color: var(--cyan); }
+.hero {
+  background: linear-gradient(120deg, #10243a, #075b82);
+  color: white;
+  padding: 95px 8%;
+}
+.hero-content { max-width: 850px; }
+.eyebrow {
+  color: #71e1e5;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+h1 { font-size: clamp(36px, 6vw, 58px); line-height: 1.15; margin: 15px 0; }
+.hero p { font-size: 18px; max-width: 700px; color: #dceaf2; }
+.button {
+  display: inline-block;
+  background: var(--cyan);
+  color: #082437;
+  padding: 11px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 10px 8px 0 0;
+}
+.button.secondary { background: transparent; color: white; border: 1px solid white; }
+section { padding: 65px 8%; }
+section:nth-of-type(even) { background: white; }
+.section-title { color: var(--navy); font-size: 30px; margin: 0 0 8px; }
+.section-intro { color: var(--muted); margin: 0 0 30px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 23px;
+  border-radius: 10px;
+  border: 1px solid #e1e9f0;
+  box-shadow: 0 5px 18px rgba(16,36,58,.05);
+}
+.card h3 { color: var(--blue); margin-top: 0; }
+.date { color: var(--muted); font-size: 14px; }
+.tags { display: flex; flex-wrap: wrap; gap: 10px; }
+.tag {
+  background: #e3f4f8;
+  color: #075b82;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+a { color: var(--blue); }
+.contact-links { display: flex; flex-wrap: wrap; gap: 18px; }
+footer {
+  background: var(--navy);
+  color: #dceaf2;
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+@media(max-width:600px) {
+  header { padding: 18px 5%; }
+  nav { gap: 12px; }
+  section { padding: 48px 6%; }
+  .hero { padding: 65px 6%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SATHISH NAGARAJAN</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Mechanical Engineer | MBA</div>
+    <h1>Building practical solutions through engineering and technology.</h1>
+    <p>
+      I am Sathish Nagarajan, a Technician at Sunningdale Tech AS in Riga, Latvia.
+      My background combines mechanical engineering, production operations,
+      quality management and business administration.
+    </p>
+    <a class="button" href="#experience">Explore My Experience</a>
+    <a class="button secondary" href="https://www.linkedin.com/in/sathish-nmsn/" target="_blank">LinkedIn Profile</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-intro">My professional background and current learning journey</p>
+  <p>
+    I am a Mechanical Engineer and MBA graduate with experience in manufacturing,
+    automated production, machine troubleshooting, supplier quality, quality
+    control and business operations.
+  </p>
+  <p>
+    Currently, I work as a Technician at Sunningdale Tech AS, supporting the
+    Mikron automated production machine, identifying technical issues and
+    contributing to production performance and continuous improvement.
+  </p>
+  <p>
+    Alongside my professional work, I am pursuing a Professional Master's Degree
+    in Computer Systems at Riga Nordic University, Latvia.
+  </p>
+</section>
+
+<section id="experience">
+  <h2 class="section-title">Professional Experience</h2>
+  <p class="section-intro">My career journey across engineering, production and operations</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Technician</h3>
+      <strong>Sunningdale Tech AS · Riga, Latvia</strong>
+      <p class="date">October 2026 – Present</p>
+      <ul>
+        <li>Monitor and troubleshoot the Mikron automated production machine.</li>
+        <li>Identify mechanical and technical issues and support corrective actions.</li>
+        <li>Perform machine adjustments and monitor product quality.</li>
+        <li>Coordinate with maintenance, engineering and quality teams.</li>
+        <li>Support continuous improvement and minimise downtime.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Inspecting Machine Operator</h3>
+      <strong>Sunningdale Tech AS · Riga, Latvia</strong>
+      <p class="date">September 2026 – October 2026</p>
+      <ul>
+        <li>Operated automated robotic inspection equipment.</li>
+        <li>Monitored inspection results and identified defective parts.</li>
+        <li>Performed basic troubleshooting and machine adjustments.</li>
+        <li>Reported production and quality issues.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Customer Service and Operations Manager</h3>
+      <strong>Palani Audios & Electricals and Palani Engineering Works · India</strong>
+      <p class="date">February 2020 – February 2022</p>
+      <ul>
+        <li>Managed daily business and workshop operations.</li>
+        <li>Supervised motor dismantling, rewinding, assembly and testing.</li>
+        <li>Operated lathe machines and workshop tools.</li>
+        <li>Coordinated procurement, inventory, staff and customer requirements.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Supplier Quality and New Product Development</h3>
+      <strong>MK Auto Components India Ltd. · Chennai, India</strong>
+      <p class="date">January 2017 – December 2019</p>
+      <ul>
+        <li>Led First Article Inspections and resolved production deviations.</li>
+        <li>Coordinated supplier quality improvements.</li>
+        <li>Improved the Return Material Authorization process.</li>
+        <li>Applied KAIZEN, POKA-YOKE and 7 Quality Tools.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Quality Control Inspector</h3>
+      <strong>MK Auto Components India Ltd. · Chennai, India</strong>
+      <p class="date">December 2016 – January 2017</p>
+      <ul>
+        <li>Conducted component inspections and part validation.</li>
+        <li>Used measuring instruments for quality checks.</li>
+        <li>Supported tooling, calibration and process improvements.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <p class="section-intro">Academic qualifications</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Professional Master's Degree in Computer Systems</h3>
+      <strong>Riga Nordic University, Latvia</strong>
+      <p class="date">September 2026 – Present</p>
+      <p>Information and Communication Technologies</p>
+    </div>
+    <div class="card">
+      <h3>Master of Business Administration</h3>
+      <strong>EKA University of Applied Sciences, Latvia</strong>
+      <p class="date">December 2021 – June 2024</p>
+    </div>
+    <div class="card">
+      <h3>Bachelor of Engineering – Mechanical Engineering</h3>
+      <strong>Anna University, India</strong>
+      <p class="date">June 2012 – April 2016</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills & Expertise</h2>
+  <p class="section-intro">Technical, quality and management capabilities</p>
+  <div class="tags">
+    <span class="tag">Mechanical Engineering</span>
+    <span class="tag">Production Operations</span>
+    <span class="tag">Automated Production Equipment</span>
+    <span class="tag">Machine Troubleshooting</span>
+    <span class="tag">Quality Control</span>
+    <span class="tag">Quality Assurance</span>
+    <span class="tag">First Article Inspection</span>
+    <span class="tag">Supplier Quality Management</span>
+    <span class="tag">KAIZEN</span>
+    <span class="tag">POKA-YOKE</span>
+    <span class="tag">7 Quality Tools</span>
+    <span class="tag">Operations Management</span>
+    <span class="tag">Team Leadership</span>
+    <span class="tag">Microsoft Office</span>
+    <span class="tag">Data Analysis</span>
+    <span class="tag">Python</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <p class="section-intro">Selected academic and technology projects</p>
+  <div class="grid">
+    <div class="card">
+      <h3>MySupport4U – AI Marketing Agency</h3>
+      <p>
+        A project exploring AI-powered employee workflows, digital marketing
+        operations and automated task management.
+      </p>
+      <a href="https://github.com/sathishn1006/mysupport4u-ai-marketing-agency" target="_blank">View GitHub Repository →</a>
+    </div>
+    <div class="card">
+      <h3>Programming for Data Science</h3>
+      <p>
+        Coursework, programming exercises and projects developed during
+        my Programming for Data Science studies.
+      </p>
+      <a href="https://github.com/sathishn1006/programming-for-data-science" target="_blank">View GitHub Repository →</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact</h2>
+  <p class="section-intro">Connect with me professionally</p>
+  <div class="contact-links">
+    <a href="mailto:sathish.nmsn@gmail.com">Email Me</a>
+    <a href="https://www.linkedin.com/in/sathish-nmsn/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/sathishn1006" target="_blank">GitHub</a>
+  </div>
+  <p>Based in Riga, Latvia.</p>
+</section>
+
+<footer>
+  © 2026 Sathish Nagarajan · Professional Portfolio
+</footer>
+
+</body>
+</html>
